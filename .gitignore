@@ -1,0 +1,14 @@
+# 生成的构建产物
+/target/
+
+# 备份文件
+**/*.rs.bk
+
+# 环境变量文件 (包含密钥，千万别提交！)
+.env
+/temp_bin/
+.vscode/
+*.swp
+
+# macOS 系统文件
+.DS_Store

@@ -1,0 +1,16 @@
+syntax = "proto3";
+package shorturl;
+
+
+message ShortUrl{
+    string short_url=1;
+};
+
+message LongUrl{
+    string long_url=1;
+};
+
+service Generate{
+    rpc put_long_url(LongUrl)returns (ShortUrl);
+    rpc get_long_url(ShortUrl)returns (LongUrl);
+}

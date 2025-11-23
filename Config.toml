@@ -1,0 +1,12 @@
+machine_id = 1
+store_path = "./temp_bin"
+max_cache_capacity = 1000
+[rpc]
+salt = "default_salt"
+addr = "[::1]:50050"
+[http]
+pod_prefix = "app"
+pod_addr_template = "%hostname.%service.svc.cluster.local:%addr"
+service_name = "shorturl"
+addr = "127.0.0.1:50051"
+auto_forward = false

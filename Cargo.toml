@@ -1,0 +1,24 @@
+[package]
+name = "shorturl"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rocksdb = "0.24"
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+axum = { version = "0.8.7" }
+config = "0.15"
+tonic = "0.14"
+prost = "0.14"
+tonic-prost = "0.14"
+derive_builder = "0.20"
+anyhow = "1"
+harsh = "0.2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+moka = { version = "0.12", features = ["future"] }
+dotenv = "0.15"
+async-trait = "0.1"
+[build-dependencies]
+tonic-prost-build = "0.14.2"
